@@ -2,12 +2,12 @@
   {
     "category_name": "Roya Group",
     "Name": "Roya TV HD",
-    "Url": "https://panel.secondonetry.skin/live/ROYA/013848468715/254236.m3u8"
+    "Url": "http://panel.secondonetry.skin:8080/live/ROYA/013848468715/254236.m3u8"
   },
   {
     "category_name": "Roya Group",
     "Name": "Roya News HD",
-    "Url": "https://panel.secondonetry.skin/live/ROYANEWS/538216615518/254238.m3u8"
+    "Url": "http://panel.secondonetry.skin:8080/live/ROYANEWS/538216615518/254238.m3u8"
   },
   {
     "category_name": "Roya Group",
